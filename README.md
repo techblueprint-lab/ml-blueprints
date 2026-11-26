@@ -1,4 +1,4 @@
-# TechBlueprint — AI & Machine Learning Blueprints (`@techblueprint-sl`)
+# TechBlueprint — AI & Machine Learning Blueprints (`@techblueprint-lk`)
 
 Daily practical Machine Learning & AI blueprints with real public datasets, clean Python code, and clear visual takeaways — covering **Classification, Clustering, NLP, Anomaly Detection, Model Diagnostics, Time Series, and Regression**.
 
@@ -11,10 +11,10 @@ Daily practical Machine Learning & AI blueprints with real public datasets, clea
 ## Quick Start
 
 ```bash
-git clone https://github.com/techblueprint-sl/ml-blueprints.git
+git clone https://github.com/techblueprint-lk/ml-blueprints.git
 cd ml-blueprints/day-001-medical-cost-predictor
 pip install -r requirements.txt
 python main.py
 ```
 
-👉 Follow **`@techblueprint-sl`** on YouTube, Facebook, TikTok & LinkedIn for daily tech blueprints!
+👉 Follow **`@techblueprint-lk`** on YouTube, Facebook, TikTok & LinkedIn for daily tech blueprints!
