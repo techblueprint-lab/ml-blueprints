@@ -1,0 +1,28 @@
+{
+  "total_rows": 10000,
+  "legit_count": 9850,
+  "fraud_count": 150,
+  "fraud_pct": 1.5,
+  "test_total": 2500,
+  "test_fraud": 37,
+  "dummy": {
+    "accuracy": 98.5,
+    "recall": 0.0,
+    "precision": 0.0,
+    "f1": 0.0,
+    "tn": 2463,
+    "fp": 0,
+    "fn": 37,
+    "tp": 0
+  },
+  "balanced_rf": {
+    "accuracy": 99.0,
+    "recall": 75.7,
+    "precision": 65.1,
+    "f1": 70.0,
+    "tn": 2448,
+    "fp": 15,
+    "fn": 9,
+    "tp": 28
+  }
+}
