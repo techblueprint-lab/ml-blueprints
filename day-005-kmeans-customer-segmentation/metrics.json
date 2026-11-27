@@ -1,0 +1,1115 @@
+{
+  "n_samples": 200,
+  "best_k": 5,
+  "silhouette_score": 0.5547,
+  "income_min": 15.0,
+  "income_max": 137.0,
+  "spending_min": 1.0,
+  "spending_max": 99.0,
+  "elbow": [
+    {
+      "k": 1,
+      "inertia": 400.0,
+      "silhouette": null
+    },
+    {
+      "k": 2,
+      "inertia": 269.69,
+      "silhouette": 0.3213
+    },
+    {
+      "k": 3,
+      "inertia": 157.7,
+      "silhouette": 0.4666
+    },
+    {
+      "k": 4,
+      "inertia": 108.92,
+      "silhouette": 0.4939
+    },
+    {
+      "k": 5,
+      "inertia": 65.57,
+      "silhouette": 0.5547
+    },
+    {
+      "k": 6,
+      "inertia": 55.06,
+      "silhouette": 0.5399
+    },
+    {
+      "k": 7,
+      "inertia": 44.86,
+      "silhouette": 0.5281
+    },
+    {
+      "k": 8,
+      "inertia": 37.23,
+      "silhouette": 0.4552
+    },
+    {
+      "k": 9,
+      "inertia": 32.39,
+      "silhouette": 0.4571
+    },
+    {
+      "k": 10,
+      "inertia": 29.98,
+      "silhouette": 0.4432
+    }
+  ],
+  "clusters": [
+    {
+      "id": 1,
+      "name": "VIP High-Spenders",
+      "tag": "VIP",
+      "color": "#10B981",
+      "count": 39,
+      "pct": 19.5,
+      "centroid_income": 86.5,
+      "centroid_spending": 82.1
+    },
+    {
+      "id": 0,
+      "name": "Balanced Middle",
+      "tag": "Balanced",
+      "color": "#3B82F6",
+      "count": 81,
+      "pct": 40.5,
+      "centroid_income": 55.3,
+      "centroid_spending": 49.5
+    },
+    {
+      "id": 3,
+      "name": "Careful Wealthy",
+      "tag": "Careful",
+      "color": "#6366F1",
+      "count": 35,
+      "pct": 17.5,
+      "centroid_income": 88.2,
+      "centroid_spending": 17.1
+    },
+    {
+      "id": 2,
+      "name": "Impulse Spenders",
+      "tag": "Impulse",
+      "color": "#F59E0B",
+      "count": 22,
+      "pct": 11.0,
+      "centroid_income": 25.7,
+      "centroid_spending": 79.4
+    },
+    {
+      "id": 4,
+      "name": "Budget Savers",
+      "tag": "Budget",
+      "color": "#EF4444",
+      "count": 23,
+      "pct": 11.5,
+      "centroid_income": 26.3,
+      "centroid_spending": 20.9
+    }
+  ],
+  "points": [
+    {
+      "income": 15.0,
+      "spending": 39.0,
+      "cluster": 4
+    },
+    {
+      "income": 15.0,
+      "spending": 81.0,
+      "cluster": 2
+    },
+    {
+      "income": 16.0,
+      "spending": 6.0,
+      "cluster": 4
+    },
+    {
+      "income": 16.0,
+      "spending": 77.0,
+      "cluster": 2
+    },
+    {
+      "income": 17.0,
+      "spending": 40.0,
+      "cluster": 4
+    },
+    {
+      "income": 17.0,
+      "spending": 76.0,
+      "cluster": 2
+    },
+    {
+      "income": 18.0,
+      "spending": 6.0,
+      "cluster": 4
+    },
+    {
+      "income": 18.0,
+      "spending": 94.0,
+      "cluster": 2
+    },
+    {
+      "income": 19.0,
+      "spending": 3.0,
+      "cluster": 4
+    },
+    {
+      "income": 19.0,
+      "spending": 72.0,
+      "cluster": 2
+    },
+    {
+      "income": 19.0,
+      "spending": 14.0,
+      "cluster": 4
+    },
+    {
+      "income": 19.0,
+      "spending": 99.0,
+      "cluster": 2
+    },
+    {
+      "income": 20.0,
+      "spending": 15.0,
+      "cluster": 4
+    },
+    {
+      "income": 20.0,
+      "spending": 77.0,
+      "cluster": 2
+    },
+    {
+      "income": 20.0,
+      "spending": 13.0,
+      "cluster": 4
+    },
+    {
+      "income": 20.0,
+      "spending": 79.0,
+      "cluster": 2
+    },
+    {
+      "income": 21.0,
+      "spending": 35.0,
+      "cluster": 4
+    },
+    {
+      "income": 21.0,
+      "spending": 66.0,
+      "cluster": 2
+    },
+    {
+      "income": 23.0,
+      "spending": 29.0,
+      "cluster": 4
+    },
+    {
+      "income": 23.0,
+      "spending": 98.0,
+      "cluster": 2
+    },
+    {
+      "income": 24.0,
+      "spending": 35.0,
+      "cluster": 4
+    },
+    {
+      "income": 24.0,
+      "spending": 73.0,
+      "cluster": 2
+    },
+    {
+      "income": 25.0,
+      "spending": 5.0,
+      "cluster": 4
+    },
+    {
+      "income": 25.0,
+      "spending": 73.0,
+      "cluster": 2
+    },
+    {
+      "income": 28.0,
+      "spending": 14.0,
+      "cluster": 4
+    },
+    {
+      "income": 28.0,
+      "spending": 82.0,
+      "cluster": 2
+    },
+    {
+      "income": 28.0,
+      "spending": 32.0,
+      "cluster": 4
+    },
+    {
+      "income": 28.0,
+      "spending": 61.0,
+      "cluster": 2
+    },
+    {
+      "income": 29.0,
+      "spending": 31.0,
+      "cluster": 4
+    },
+    {
+      "income": 29.0,
+      "spending": 87.0,
+      "cluster": 2
+    },
+    {
+      "income": 30.0,
+      "spending": 4.0,
+      "cluster": 4
+    },
+    {
+      "income": 30.0,
+      "spending": 73.0,
+      "cluster": 2
+    },
+    {
+      "income": 33.0,
+      "spending": 4.0,
+      "cluster": 4
+    },
+    {
+      "income": 33.0,
+      "spending": 92.0,
+      "cluster": 2
+    },
+    {
+      "income": 33.0,
+      "spending": 14.0,
+      "cluster": 4
+    },
+    {
+      "income": 33.0,
+      "spending": 81.0,
+      "cluster": 2
+    },
+    {
+      "income": 34.0,
+      "spending": 17.0,
+      "cluster": 4
+    },
+    {
+      "income": 34.0,
+      "spending": 73.0,
+      "cluster": 2
+    },
+    {
+      "income": 37.0,
+      "spending": 26.0,
+      "cluster": 4
+    },
+    {
+      "income": 37.0,
+      "spending": 75.0,
+      "cluster": 2
+    },
+    {
+      "income": 38.0,
+      "spending": 35.0,
+      "cluster": 4
+    },
+    {
+      "income": 38.0,
+      "spending": 92.0,
+      "cluster": 2
+    },
+    {
+      "income": 39.0,
+      "spending": 36.0,
+      "cluster": 4
+    },
+    {
+      "income": 39.0,
+      "spending": 61.0,
+      "cluster": 0
+    },
+    {
+      "income": 39.0,
+      "spending": 28.0,
+      "cluster": 4
+    },
+    {
+      "income": 39.0,
+      "spending": 65.0,
+      "cluster": 2
+    },
+    {
+      "income": 40.0,
+      "spending": 55.0,
+      "cluster": 0
+    },
+    {
+      "income": 40.0,
+      "spending": 47.0,
+      "cluster": 0
+    },
+    {
+      "income": 40.0,
+      "spending": 42.0,
+      "cluster": 0
+    },
+    {
+      "income": 40.0,
+      "spending": 42.0,
+      "cluster": 0
+    },
+    {
+      "income": 42.0,
+      "spending": 52.0,
+      "cluster": 0
+    },
+    {
+      "income": 42.0,
+      "spending": 60.0,
+      "cluster": 0
+    },
+    {
+      "income": 43.0,
+      "spending": 54.0,
+      "cluster": 0
+    },
+    {
+      "income": 43.0,
+      "spending": 60.0,
+      "cluster": 0
+    },
+    {
+      "income": 43.0,
+      "spending": 45.0,
+      "cluster": 0
+    },
+    {
+      "income": 43.0,
+      "spending": 41.0,
+      "cluster": 0
+    },
+    {
+      "income": 44.0,
+      "spending": 50.0,
+      "cluster": 0
+    },
+    {
+      "income": 44.0,
+      "spending": 46.0,
+      "cluster": 0
+    },
+    {
+      "income": 46.0,
+      "spending": 51.0,
+      "cluster": 0
+    },
+    {
+      "income": 46.0,
+      "spending": 46.0,
+      "cluster": 0
+    },
+    {
+      "income": 46.0,
+      "spending": 56.0,
+      "cluster": 0
+    },
+    {
+      "income": 46.0,
+      "spending": 55.0,
+      "cluster": 0
+    },
+    {
+      "income": 47.0,
+      "spending": 52.0,
+      "cluster": 0
+    },
+    {
+      "income": 47.0,
+      "spending": 59.0,
+      "cluster": 0
+    },
+    {
+      "income": 48.0,
+      "spending": 51.0,
+      "cluster": 0
+    },
+    {
+      "income": 48.0,
+      "spending": 59.0,
+      "cluster": 0
+    },
+    {
+      "income": 48.0,
+      "spending": 50.0,
+      "cluster": 0
+    },
+    {
+      "income": 48.0,
+      "spending": 48.0,
+      "cluster": 0
+    },
+    {
+      "income": 48.0,
+      "spending": 59.0,
+      "cluster": 0
+    },
+    {
+      "income": 48.0,
+      "spending": 47.0,
+      "cluster": 0
+    },
+    {
+      "income": 49.0,
+      "spending": 55.0,
+      "cluster": 0
+    },
+    {
+      "income": 49.0,
+      "spending": 42.0,
+      "cluster": 0
+    },
+    {
+      "income": 50.0,
+      "spending": 49.0,
+      "cluster": 0
+    },
+    {
+      "income": 50.0,
+      "spending": 56.0,
+      "cluster": 0
+    },
+    {
+      "income": 54.0,
+      "spending": 47.0,
+      "cluster": 0
+    },
+    {
+      "income": 54.0,
+      "spending": 54.0,
+      "cluster": 0
+    },
+    {
+      "income": 54.0,
+      "spending": 53.0,
+      "cluster": 0
+    },
+    {
+      "income": 54.0,
+      "spending": 48.0,
+      "cluster": 0
+    },
+    {
+      "income": 54.0,
+      "spending": 52.0,
+      "cluster": 0
+    },
+    {
+      "income": 54.0,
+      "spending": 42.0,
+      "cluster": 0
+    },
+    {
+      "income": 54.0,
+      "spending": 51.0,
+      "cluster": 0
+    },
+    {
+      "income": 54.0,
+      "spending": 55.0,
+      "cluster": 0
+    },
+    {
+      "income": 54.0,
+      "spending": 41.0,
+      "cluster": 0
+    },
+    {
+      "income": 54.0,
+      "spending": 44.0,
+      "cluster": 0
+    },
+    {
+      "income": 54.0,
+      "spending": 57.0,
+      "cluster": 0
+    },
+    {
+      "income": 54.0,
+      "spending": 46.0,
+      "cluster": 0
+    },
+    {
+      "income": 57.0,
+      "spending": 58.0,
+      "cluster": 0
+    },
+    {
+      "income": 57.0,
+      "spending": 55.0,
+      "cluster": 0
+    },
+    {
+      "income": 58.0,
+      "spending": 60.0,
+      "cluster": 0
+    },
+    {
+      "income": 58.0,
+      "spending": 46.0,
+      "cluster": 0
+    },
+    {
+      "income": 59.0,
+      "spending": 55.0,
+      "cluster": 0
+    },
+    {
+      "income": 59.0,
+      "spending": 41.0,
+      "cluster": 0
+    },
+    {
+      "income": 60.0,
+      "spending": 49.0,
+      "cluster": 0
+    },
+    {
+      "income": 60.0,
+      "spending": 40.0,
+      "cluster": 0
+    },
+    {
+      "income": 60.0,
+      "spending": 42.0,
+      "cluster": 0
+    },
+    {
+      "income": 60.0,
+      "spending": 52.0,
+      "cluster": 0
+    },
+    {
+      "income": 60.0,
+      "spending": 47.0,
+      "cluster": 0
+    },
+    {
+      "income": 60.0,
+      "spending": 50.0,
+      "cluster": 0
+    },
+    {
+      "income": 61.0,
+      "spending": 42.0,
+      "cluster": 0
+    },
+    {
+      "income": 61.0,
+      "spending": 49.0,
+      "cluster": 0
+    },
+    {
+      "income": 62.0,
+      "spending": 41.0,
+      "cluster": 0
+    },
+    {
+      "income": 62.0,
+      "spending": 48.0,
+      "cluster": 0
+    },
+    {
+      "income": 62.0,
+      "spending": 59.0,
+      "cluster": 0
+    },
+    {
+      "income": 62.0,
+      "spending": 55.0,
+      "cluster": 0
+    },
+    {
+      "income": 62.0,
+      "spending": 56.0,
+      "cluster": 0
+    },
+    {
+      "income": 62.0,
+      "spending": 42.0,
+      "cluster": 0
+    },
+    {
+      "income": 63.0,
+      "spending": 50.0,
+      "cluster": 0
+    },
+    {
+      "income": 63.0,
+      "spending": 46.0,
+      "cluster": 0
+    },
+    {
+      "income": 63.0,
+      "spending": 43.0,
+      "cluster": 0
+    },
+    {
+      "income": 63.0,
+      "spending": 48.0,
+      "cluster": 0
+    },
+    {
+      "income": 63.0,
+      "spending": 52.0,
+      "cluster": 0
+    },
+    {
+      "income": 63.0,
+      "spending": 54.0,
+      "cluster": 0
+    },
+    {
+      "income": 64.0,
+      "spending": 42.0,
+      "cluster": 0
+    },
+    {
+      "income": 64.0,
+      "spending": 46.0,
+      "cluster": 0
+    },
+    {
+      "income": 65.0,
+      "spending": 48.0,
+      "cluster": 0
+    },
+    {
+      "income": 65.0,
+      "spending": 50.0,
+      "cluster": 0
+    },
+    {
+      "income": 65.0,
+      "spending": 43.0,
+      "cluster": 0
+    },
+    {
+      "income": 65.0,
+      "spending": 59.0,
+      "cluster": 0
+    },
+    {
+      "income": 67.0,
+      "spending": 43.0,
+      "cluster": 0
+    },
+    {
+      "income": 67.0,
+      "spending": 57.0,
+      "cluster": 0
+    },
+    {
+      "income": 67.0,
+      "spending": 56.0,
+      "cluster": 0
+    },
+    {
+      "income": 67.0,
+      "spending": 40.0,
+      "cluster": 0
+    },
+    {
+      "income": 69.0,
+      "spending": 58.0,
+      "cluster": 0
+    },
+    {
+      "income": 69.0,
+      "spending": 91.0,
+      "cluster": 1
+    },
+    {
+      "income": 70.0,
+      "spending": 29.0,
+      "cluster": 3
+    },
+    {
+      "income": 70.0,
+      "spending": 77.0,
+      "cluster": 1
+    },
+    {
+      "income": 71.0,
+      "spending": 35.0,
+      "cluster": 0
+    },
+    {
+      "income": 71.0,
+      "spending": 95.0,
+      "cluster": 1
+    },
+    {
+      "income": 71.0,
+      "spending": 11.0,
+      "cluster": 3
+    },
+    {
+      "income": 71.0,
+      "spending": 75.0,
+      "cluster": 1
+    },
+    {
+      "income": 71.0,
+      "spending": 9.0,
+      "cluster": 3
+    },
+    {
+      "income": 71.0,
+      "spending": 75.0,
+      "cluster": 1
+    },
+    {
+      "income": 72.0,
+      "spending": 34.0,
+      "cluster": 0
+    },
+    {
+      "income": 72.0,
+      "spending": 71.0,
+      "cluster": 1
+    },
+    {
+      "income": 73.0,
+      "spending": 5.0,
+      "cluster": 3
+    },
+    {
+      "income": 73.0,
+      "spending": 88.0,
+      "cluster": 1
+    },
+    {
+      "income": 73.0,
+      "spending": 7.0,
+      "cluster": 3
+    },
+    {
+      "income": 73.0,
+      "spending": 73.0,
+      "cluster": 1
+    },
+    {
+      "income": 74.0,
+      "spending": 10.0,
+      "cluster": 3
+    },
+    {
+      "income": 74.0,
+      "spending": 72.0,
+      "cluster": 1
+    },
+    {
+      "income": 75.0,
+      "spending": 5.0,
+      "cluster": 3
+    },
+    {
+      "income": 75.0,
+      "spending": 93.0,
+      "cluster": 1
+    },
+    {
+      "income": 76.0,
+      "spending": 40.0,
+      "cluster": 0
+    },
+    {
+      "income": 76.0,
+      "spending": 87.0,
+      "cluster": 1
+    },
+    {
+      "income": 77.0,
+      "spending": 12.0,
+      "cluster": 3
+    },
+    {
+      "income": 77.0,
+      "spending": 97.0,
+      "cluster": 1
+    },
+    {
+      "income": 77.0,
+      "spending": 36.0,
+      "cluster": 3
+    },
+    {
+      "income": 77.0,
+      "spending": 74.0,
+      "cluster": 1
+    },
+    {
+      "income": 78.0,
+      "spending": 22.0,
+      "cluster": 3
+    },
+    {
+      "income": 78.0,
+      "spending": 90.0,
+      "cluster": 1
+    },
+    {
+      "income": 78.0,
+      "spending": 17.0,
+      "cluster": 3
+    },
+    {
+      "income": 78.0,
+      "spending": 88.0,
+      "cluster": 1
+    },
+    {
+      "income": 78.0,
+      "spending": 20.0,
+      "cluster": 3
+    },
+    {
+      "income": 78.0,
+      "spending": 76.0,
+      "cluster": 1
+    },
+    {
+      "income": 78.0,
+      "spending": 16.0,
+      "cluster": 3
+    },
+    {
+      "income": 78.0,
+      "spending": 89.0,
+      "cluster": 1
+    },
+    {
+      "income": 78.0,
+      "spending": 1.0,
+      "cluster": 3
+    },
+    {
+      "income": 78.0,
+      "spending": 78.0,
+      "cluster": 1
+    },
+    {
+      "income": 78.0,
+      "spending": 1.0,
+      "cluster": 3
+    },
+    {
+      "income": 78.0,
+      "spending": 73.0,
+      "cluster": 1
+    },
+    {
+      "income": 79.0,
+      "spending": 35.0,
+      "cluster": 3
+    },
+    {
+      "income": 79.0,
+      "spending": 83.0,
+      "cluster": 1
+    },
+    {
+      "income": 81.0,
+      "spending": 5.0,
+      "cluster": 3
+    },
+    {
+      "income": 81.0,
+      "spending": 93.0,
+      "cluster": 1
+    },
+    {
+      "income": 85.0,
+      "spending": 26.0,
+      "cluster": 3
+    },
+    {
+      "income": 85.0,
+      "spending": 75.0,
+      "cluster": 1
+    },
+    {
+      "income": 86.0,
+      "spending": 20.0,
+      "cluster": 3
+    },
+    {
+      "income": 86.0,
+      "spending": 95.0,
+      "cluster": 1
+    },
+    {
+      "income": 87.0,
+      "spending": 27.0,
+      "cluster": 3
+    },
+    {
+      "income": 87.0,
+      "spending": 63.0,
+      "cluster": 1
+    },
+    {
+      "income": 87.0,
+      "spending": 13.0,
+      "cluster": 3
+    },
+    {
+      "income": 87.0,
+      "spending": 75.0,
+      "cluster": 1
+    },
+    {
+      "income": 87.0,
+      "spending": 10.0,
+      "cluster": 3
+    },
+    {
+      "income": 87.0,
+      "spending": 92.0,
+      "cluster": 1
+    },
+    {
+      "income": 88.0,
+      "spending": 13.0,
+      "cluster": 3
+    },
+    {
+      "income": 88.0,
+      "spending": 86.0,
+      "cluster": 1
+    },
+    {
+      "income": 88.0,
+      "spending": 15.0,
+      "cluster": 3
+    },
+    {
+      "income": 88.0,
+      "spending": 69.0,
+      "cluster": 1
+    },
+    {
+      "income": 93.0,
+      "spending": 14.0,
+      "cluster": 3
+    },
+    {
+      "income": 93.0,
+      "spending": 90.0,
+      "cluster": 1
+    },
+    {
+      "income": 97.0,
+      "spending": 32.0,
+      "cluster": 3
+    },
+    {
+      "income": 97.0,
+      "spending": 86.0,
+      "cluster": 1
+    },
+    {
+      "income": 98.0,
+      "spending": 15.0,
+      "cluster": 3
+    },
+    {
+      "income": 98.0,
+      "spending": 88.0,
+      "cluster": 1
+    },
+    {
+      "income": 99.0,
+      "spending": 39.0,
+      "cluster": 3
+    },
+    {
+      "income": 99.0,
+      "spending": 97.0,
+      "cluster": 1
+    },
+    {
+      "income": 101.0,
+      "spending": 24.0,
+      "cluster": 3
+    },
+    {
+      "income": 101.0,
+      "spending": 68.0,
+      "cluster": 1
+    },
+    {
+      "income": 103.0,
+      "spending": 17.0,
+      "cluster": 3
+    },
+    {
+      "income": 103.0,
+      "spending": 85.0,
+      "cluster": 1
+    },
+    {
+      "income": 103.0,
+      "spending": 23.0,
+      "cluster": 3
+    },
+    {
+      "income": 103.0,
+      "spending": 69.0,
+      "cluster": 1
+    },
+    {
+      "income": 113.0,
+      "spending": 8.0,
+      "cluster": 3
+    },
+    {
+      "income": 113.0,
+      "spending": 91.0,
+      "cluster": 1
+    },
+    {
+      "income": 120.0,
+      "spending": 16.0,
+      "cluster": 3
+    },
+    {
+      "income": 120.0,
+      "spending": 79.0,
+      "cluster": 1
+    },
+    {
+      "income": 126.0,
+      "spending": 28.0,
+      "cluster": 3
+    },
+    {
+      "income": 126.0,
+      "spending": 74.0,
+      "cluster": 1
+    },
+    {
+      "income": 137.0,
+      "spending": 18.0,
+      "cluster": 3
+    },
+    {
+      "income": 137.0,
+      "spending": 83.0,
+      "cluster": 1
+    }
+  ]
+}
