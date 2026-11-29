@@ -9,6 +9,7 @@ Daily practical Machine Learning & AI blueprints with real datasets, clean Pytho
 | **001** | **Medical Insurance Cost Predictor** | Categorical encoding + Feature Importance (`R² = 89%`, `MAE = $2,536`) | Random Forest Regressor | [`day-001-medical-cost-predictor`](day-001-medical-cost-predictor/) |
 | **003** | **Why 98.5% Accuracy Lies (Fraud Classifier)** | Imbalanced data trap: Accuracy vs. Precision, Recall (`0% → 75.7%`) & F1-Score | Balanced Random Forest | [`day-003-accuracy-trap-fraud-classifier`](day-003-accuracy-trap-fraud-classifier/) |
 | **005** | **Customer Segmentation (Zero Labels)** | Unsupervised clustering: `StandardScaler`, Elbow Method (`K=5`) & Silhouette Score (`0.555`) | K-Means (`k-means++`) | [`day-005-kmeans-customer-segmentation`](day-005-kmeans-customer-segmentation/) |
+| **007** | **NLP Spam Detector (5,572 Real SMS)** | TF-IDF word weights + raising threshold (`0.50→0.65`) cuts blocked legit texts `15→2` (`98.5%` Precision) | TF-IDF + Logistic Regression | [`day-007-nlp-spam-detector`](day-007-nlp-spam-detector/) |
 
 ## Quick Start
 

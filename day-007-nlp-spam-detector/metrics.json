@@ -1,0 +1,93 @@
+{
+  "n_total": 5572,
+  "n_ham": 4825,
+  "n_spam": 747,
+  "spam_pct": 13.4,
+  "vocab_size": 5000,
+  "results": {
+    "default_50": {
+      "threshold": 0.5,
+      "precision": 90.1,
+      "recall": 91.9,
+      "f1": 91.0,
+      "false_positives": 15,
+      "true_positives": 137,
+      "false_negatives": 12,
+      "true_negatives": 951
+    },
+    "safe_65": {
+      "threshold": 0.65,
+      "precision": 98.5,
+      "recall": 86.6,
+      "f1": 92.1,
+      "false_positives": 2,
+      "true_positives": 129,
+      "false_negatives": 20,
+      "true_negatives": 964
+    }
+  },
+  "top_spam_words": [
+    {
+      "word": "txt",
+      "weight": 4.99
+    },
+    {
+      "word": "uk",
+      "weight": 4.15
+    },
+    {
+      "word": "mobile",
+      "weight": 4.05
+    },
+    {
+      "word": "claim",
+      "weight": 3.74
+    },
+    {
+      "word": "www",
+      "weight": 3.68
+    },
+    {
+      "word": "free",
+      "weight": 3.63
+    }
+  ],
+  "top_ham_words": [
+    {
+      "word": "ok",
+      "weight": -2.2
+    },
+    {
+      "word": "ll",
+      "weight": -2.01
+    },
+    {
+      "word": "da",
+      "weight": -1.81
+    },
+    {
+      "word": "home",
+      "weight": -1.74
+    },
+    {
+      "word": "gt",
+      "weight": -1.7
+    },
+    {
+      "word": "lt",
+      "weight": -1.68
+    }
+  ],
+  "samples": [
+    {
+      "text": "URGENT! You won a FREE $500 gift card. Reply CLAIM now!",
+      "spam_prob": 99.1,
+      "label": "SPAM"
+    },
+    {
+      "text": "Hey, are we still meeting at 6pm for coffee?",
+      "spam_prob": 8.0,
+      "label": "SAFE"
+    }
+  ]
+}
