@@ -11,6 +11,7 @@ Daily practical Machine Learning & AI blueprints with real datasets, clean Pytho
 | **005** | **Customer Segmentation (Zero Labels)** | Unsupervised clustering: `StandardScaler`, Elbow Method (`K=5`) & Silhouette Score (`0.555`) | K-Means (`k-means++`) | [`day-005-kmeans-customer-segmentation`](day-005-kmeans-customer-segmentation/) |
 | **007** | **NLP Spam Detector (5,572 Real SMS)** | TF-IDF word weights + raising threshold (`0.50→0.65`) cuts blocked legit texts `15→2` (`98.5%` Precision) | TF-IDF + Logistic Regression | [`day-007-nlp-spam-detector`](day-007-nlp-spam-detector/) |
 | **009** | **Server Anomaly Detection (Zero Labels)** | Static `CPU > 82%` misses DB deadlocks (`48.6%` Recall) vs. Isolation Forest (`97.1%` F1) | Isolation Forest | [`day-009-anomaly-detection-isolation-forest`](day-009-anomaly-detection-isolation-forest/) |
+| **011** | **Movie Recommender (3,176 Real Movies)** | Content-based Feature Soup + Cosine Similarity blended (`70/30`) with IMDb Weighted Rating | TF-IDF + Cosine Similarity | [`day-011-movie-recommender-cosine-similarity`](day-011-movie-recommender-cosine-similarity/) |
 
 ## Quick Start
 

@@ -1,0 +1,74 @@
+{
+  "n_movies": 3176,
+  "n_tokens": 820,
+  "demos": {
+    "The Dark Knight": [
+      {
+        "title": "Batman Begins",
+        "genre": "Action",
+        "director": "Christopher Nolan",
+        "imdb": 8.3,
+        "similarity": 100.0,
+        "score": 95.2
+      },
+      {
+        "title": "Inception",
+        "genre": "Thriller/Suspense",
+        "director": "Christopher Nolan",
+        "imdb": 9.1,
+        "similarity": 65.7,
+        "score": 74.6
+      },
+      {
+        "title": "Memento",
+        "genre": "Drama",
+        "director": "Christopher Nolan",
+        "imdb": 8.7,
+        "similarity": 64.2,
+        "score": 72.0
+      },
+      {
+        "title": "The Prestige",
+        "genre": "Thriller/Suspense",
+        "director": "Christopher Nolan",
+        "imdb": 8.4,
+        "similarity": 61.4,
+        "score": 68.4
+      }
+    ],
+    "Toy Story": [
+      {
+        "title": "Toy Story 2",
+        "genre": "Adventure",
+        "director": "John Lasseter",
+        "imdb": 8.0,
+        "similarity": 100.0,
+        "score": 93.0
+      },
+      {
+        "title": "A Bug's Life",
+        "genre": "Adventure",
+        "director": "John Lasseter",
+        "imdb": 7.3,
+        "similarity": 95.5,
+        "score": 86.1
+      },
+      {
+        "title": "Cars",
+        "genre": "Comedy",
+        "director": "John Lasseter",
+        "imdb": 7.5,
+        "similarity": 88.3,
+        "score": 82.0
+      },
+      {
+        "title": "Toy Story 3",
+        "genre": "Adventure",
+        "director": "nan",
+        "imdb": 8.9,
+        "similarity": 56.3,
+        "score": 65.3
+      }
+    ]
+  }
+}
