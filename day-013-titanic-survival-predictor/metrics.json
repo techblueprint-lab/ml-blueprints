@@ -1,0 +1,15 @@
+{
+  "n_rows": 891,
+  "missing_age": 177,
+  "accuracy": 80.4,
+  "precision": 82.7,
+  "recall": 62.3,
+  "cm": {
+    "tn": 101,
+    "fp": 9,
+    "fn": 26,
+    "tp": 43
+  },
+  "pred_male_3rd": 9.1,
+  "pred_female_1st": 95.2
+}
