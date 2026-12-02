@@ -13,6 +13,7 @@ Daily practical Machine Learning & AI blueprints with real datasets, clean Pytho
 | **009** | **Server Anomaly Detection (Zero Labels)** | Static `CPU > 82%` misses DB deadlocks (`48.6%` Recall) vs. Isolation Forest (`97.1%` F1) | Isolation Forest | [`day-009-anomaly-detection-isolation-forest`](day-009-anomaly-detection-isolation-forest/) |
 | **011** | **Movie Recommender (3,176 Real Movies)** | Content-based Feature Soup + Cosine Similarity blended (`70/30`) with IMDb Weighted Rating | TF-IDF + Cosine Similarity | [`day-011-movie-recommender-cosine-similarity`](day-011-movie-recommender-cosine-similarity/) |
 | **013** | **Titanic Survival Predictor (891 Passengers)** | Clean 5-step pipeline: Import CSV → Clean → Fit → Accuracy (`80.4%`) & Precision (`82.7%`) → Predict | Gradient Boosting | [`day-013-titanic-survival-predictor`](day-013-titanic-survival-predictor/) |
+| **015** | **Heart Disease Risk Predictor (303 Patients)** | Why Logistic Regression (`0–100%` risk + explainable weights) + `Pipeline` usage (`82.0%` Acc) | Logistic Regression | [`day-015-heart-disease-logistic-regression`](day-015-heart-disease-logistic-regression/) |
 
 ## Quick Start
 

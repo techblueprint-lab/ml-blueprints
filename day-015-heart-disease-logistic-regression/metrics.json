@@ -1,0 +1,8 @@
+{
+  "n_rows": 303,
+  "accuracy": 82.0,
+  "precision": 81.5,
+  "recall": 78.6,
+  "pred_low": 5.3,
+  "pred_high": 62.3
+}
