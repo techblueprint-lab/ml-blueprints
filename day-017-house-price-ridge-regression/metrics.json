@@ -1,0 +1,8 @@
+{
+  "n_rows": 20640,
+  "missing_beds": 207,
+  "mae": 50646,
+  "r2": 62.6,
+  "actual_price": 47700,
+  "pred_price": 54073
+}
