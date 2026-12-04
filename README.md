@@ -15,6 +15,7 @@ Daily practical Machine Learning & AI blueprints with real datasets, clean Pytho
 | **013** | **Titanic Survival Predictor (891 Passengers)** | Clean 5-step pipeline: Import CSV → Clean → Fit → Accuracy (`80.4%`) & Precision (`82.7%`) → Predict | Gradient Boosting | [`day-013-titanic-survival-predictor`](day-013-titanic-survival-predictor/) |
 | **015** | **Heart Disease Risk Predictor (303 Patients)** | Why Logistic Regression (`0–100%` risk + explainable weights) + `Pipeline` usage (`82.0%` Acc) | Logistic Regression | [`day-015-heart-disease-logistic-regression`](day-015-heart-disease-logistic-regression/) |
 | **017** | **House Price Predictor (20,640 Homes)** | Line-by-line Python + why `Ridge(alpha=10.0)` at `model.fit()` tames correlated features | Ridge Regression | [`day-017-house-price-ridge-regression`](day-017-house-price-ridge-regression/) |
+| **019** | **Diabetes Risk Predictor (768 Patients)** | Line-by-line Python + why `RandomForestClassifier` at `model.fit()` captures non-linear thresholds (`72.7%` Acc) | Random Forest | [`day-019-diabetes-risk-random-forest`](day-019-diabetes-risk-random-forest/) |
 
 ## Quick Start
 

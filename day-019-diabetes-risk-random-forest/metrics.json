@@ -1,0 +1,21 @@
+{
+  "rows": 768,
+  "missing_values_fixed": 652,
+  "test_rows": 154,
+  "accuracy_pct": 72.7,
+  "precision_pct": 63.6,
+  "recall_pct": 51.9,
+  "sample_patient": {
+    "Pregnancies": 8,
+    "Glucose": 197,
+    "BloodPressure": 74,
+    "SkinThickness": 29.0,
+    "Insulin": 125.0,
+    "BMI": 25.9,
+    "DiabetesPedigreeFunction": 1.191,
+    "Age": 39
+  },
+  "sample_actual": 1,
+  "sample_predicted": 1,
+  "sample_risk_pct": 64.7
+}
