@@ -1,0 +1,12 @@
+{
+  "rows_clean": 487,
+  "train_days": 389,
+  "test_days": 98,
+  "accuracy_pct": 48.0,
+  "precision_pct": 75.0,
+  "latest_date": "2017-02-16",
+  "latest_close": 135.35,
+  "sample_actual_up": 0,
+  "sample_pred_up": 0,
+  "sample_prob_up_pct": 44.9
+}

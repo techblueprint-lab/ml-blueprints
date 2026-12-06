@@ -16,6 +16,7 @@ Daily practical Machine Learning & AI blueprints with real datasets, clean Pytho
 | **015** | **Heart Disease Risk Predictor (303 Patients)** | Why Logistic Regression (`0–100%` risk + explainable weights) + `Pipeline` usage (`82.0%` Acc) | Logistic Regression | [`day-015-heart-disease-logistic-regression`](day-015-heart-disease-logistic-regression/) |
 | **017** | **House Price Predictor (20,640 Homes)** | Line-by-line Python + why `Ridge(alpha=10.0)` at `model.fit()` tames correlated features | Ridge Regression | [`day-017-house-price-ridge-regression`](day-017-house-price-ridge-regression/) |
 | **019** | **Diabetes Risk Predictor (768 Patients)** | Line-by-line Python + why `RandomForestClassifier` at `model.fit()` captures non-linear thresholds (`72.7%` Acc) | Random Forest | [`day-019-diabetes-risk-random-forest`](day-019-diabetes-risk-random-forest/) |
+| **021** | **Stock Trend Predictor (AAPL Daily)** | Line-by-line Python + chronological split + why `LogisticRegression` at `model.fit()` (`75.0%` UP Precision) | Logistic Regression | [`day-021-stock-trend-logistic-regression`](day-021-stock-trend-logistic-regression/) |
 
 ## Quick Start
 
