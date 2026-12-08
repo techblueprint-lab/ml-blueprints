@@ -1,0 +1,13 @@
+{
+  "rows": 7043,
+  "missing_charges_fixed": 11,
+  "test_rows": 1409,
+  "accuracy_pct": 79.3,
+  "precision_pct": 64.0,
+  "recall_pct": 50.0,
+  "sample_tenure": 13,
+  "sample_monthly": 102.25,
+  "sample_contract": "Month-to-month",
+  "sample_actual": "Yes",
+  "sample_churn_prob_pct": 67.8
+}

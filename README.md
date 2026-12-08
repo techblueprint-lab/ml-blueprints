@@ -17,6 +17,7 @@ Daily practical Machine Learning & AI blueprints with real datasets, clean Pytho
 | **017** | **House Price Predictor (20,640 Homes)** | Line-by-line Python + why `Ridge(alpha=10.0)` at `model.fit()` tames correlated features | Ridge Regression | [`day-017-house-price-ridge-regression`](day-017-house-price-ridge-regression/) |
 | **019** | **Diabetes Risk Predictor (768 Patients)** | Line-by-line Python + why `RandomForestClassifier` at `model.fit()` captures non-linear thresholds (`72.7%` Acc) | Random Forest | [`day-019-diabetes-risk-random-forest`](day-019-diabetes-risk-random-forest/) |
 | **021** | **Stock Trend Predictor (AAPL Daily)** | Line-by-line Python + chronological split + why `LogisticRegression` at `model.fit()` (`75.0%` UP Precision) | Logistic Regression | [`day-021-stock-trend-logistic-regression`](day-021-stock-trend-logistic-regression/) |
+| **023** | **Customer Churn Predictor (7,043 Telco)** | Line-by-line Python + why `GradientBoostingClassifier` at `model.fit()` (`79.3%` Acc, `64.0%` Prec) | Gradient Boosting | [`day-023-customer-churn-gradient-boosting`](day-023-customer-churn-gradient-boosting/) |
 
 ## Quick Start
 
