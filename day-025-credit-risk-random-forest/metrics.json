@@ -1,0 +1,12 @@
+{
+  "rows": 1000,
+  "test_rows": 200,
+  "accuracy_pct": 72.0,
+  "precision_pct": 52.6,
+  "recall_pct": 68.3,
+  "sample_amount": 2124,
+  "sample_duration": 18,
+  "sample_age": 24,
+  "sample_actual_default": 1,
+  "sample_default_prob_pct": 68.6
+}
