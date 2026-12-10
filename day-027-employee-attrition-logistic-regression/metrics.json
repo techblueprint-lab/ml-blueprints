@@ -1,0 +1,12 @@
+{
+  "rows": 1470,
+  "test_rows": 294,
+  "accuracy_pct": 72.1,
+  "precision_pct": 33.9,
+  "recall_pct": 78.7,
+  "sample_age": 36,
+  "sample_income": 3388,
+  "sample_overtime": "Yes",
+  "sample_actual": "Yes",
+  "sample_quit_prob_pct": 76.8
+}
