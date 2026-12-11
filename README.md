@@ -20,6 +20,7 @@ Daily practical Machine Learning & AI blueprints with real datasets, clean Pytho
 | **023** | **Customer Churn Predictor (7,043 Telco)** | Line-by-line Python + why `GradientBoostingClassifier` at `model.fit()` (`79.3%` Acc, `64.0%` Prec) | Gradient Boosting | [`day-023-customer-churn-gradient-boosting`](day-023-customer-churn-gradient-boosting/) |
 | **025** | **Credit Risk Predictor (1,000 Loans)** | Line-by-line Python + why `RandomForestClassifier(class_weight="balanced")` at `model.fit()` (`68.3%` Default Recall) | Balanced Random Forest | [`day-025-credit-risk-random-forest`](day-025-credit-risk-random-forest/) |
 | **027** | **Employee Attrition Predictor (1,470 HR)** | Line-by-line Python + why `LogisticRegression(class_weight="balanced")` at `model.fit()` (`78.7%` Quit Recall) | Balanced Logistic Regression | [`day-027-employee-attrition-logistic-regression`](day-027-employee-attrition-logistic-regression/) |
+| **029** | **Building Energy Predictor (1,200 Buildings)** | Line-by-line Python + why `GradientBoostingRegressor` at `model.fit()` (`96.6%` R², `7.29 kWh` MAE) | Gradient Boosting | [`day-029-energy-consumption-gradient-boosting`](day-029-energy-consumption-gradient-boosting/) |
 
 ## Quick Start
 

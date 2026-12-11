@@ -1,0 +1,14 @@
+{
+  "total_rows": 1200,
+  "test_rows": 240,
+  "mae_kwh": 7.29,
+  "r2_score": 0.9656,
+  "sample": {
+    "sqft": 3702,
+    "temp_c": 9.9,
+    "occupancy": 14,
+    "hvac_on": 1,
+    "actual_kwh": 84.7,
+    "pred_kwh": 81.0
+  }
+}
